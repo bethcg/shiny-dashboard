@@ -9,12 +9,13 @@ FROM renku/renkulab-r:4.0.0-renku0.10.4-0.6.3
 # e.g. the following installs apt-utils and vim; each pkg on its own line, all lines
 # except for the last end with backslash '\' to continue the RUN line
 #
-# USER root
+USER root
 # RUN apt-get update && \
 #    apt-get install -y --no-install-recommends \
 #    apt-utils \
 #    vim
-# USER ${NB_USER}
+RUN /rocker_scripts/install_shiny_server.sh
+USER ${NB_USER}
 
 # install the R dependencies
 COPY install.R /tmp/
