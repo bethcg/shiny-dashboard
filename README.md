@@ -1,7 +1,7 @@
 # shiny example
 
 A minimal project demonstrating how to set up shiny as a default environment
-on Renklab. 
+on Renkulab. 
 
 All the is needed is
 
