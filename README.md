@@ -5,6 +5,7 @@ on Renkulab.
 
 All the is needed is
 
+1. start from one of our standard R project templates
 1. add `jupyter-shiny-proxy` to the `requirements.txt` file
 2. add `RUN /rocker_scripts/install_shiny_server.sh` to the `Dockerfile`
 3. if you want the `/shiny` option to appear on the environments list, add `default_url = /shiny` in the `interactive` section of your `.renku/renku.ini` file
