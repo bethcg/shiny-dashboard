@@ -1,0 +1,11 @@
+'@context':
+  created: schema:dateCreated
+  schema: http://schema.org/
+  name: schema:name
+  updated: schema:dateUpdated
+  version: schema:schemaVersion
+'@type': schema:Project
+created: 2020-10-13T07:34:08.190Z
+name: shiny example
+updated: 2020-10-13T07:34:08.190Z
+version: '4'
