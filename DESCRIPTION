@@ -1,0 +1,18 @@
+Package: exampleApp
+Title: An example shiny app
+Version: 0.0.0.9000
+Authors@R: 
+  person(given = "Richard J.",
+         family = "Acton",
+         role = c("aut", "cre"),
+         email = "Richard.Acton@babraham.ac.uk",
+         comment = c(ORCID = "0000-0002-2574-9611"))
+Description: Shows how to make an Renku repo run a shiny app.
+License:MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+  Roxygen: list(markdown = TRUE)
+  RoxygenNote:
+Depends: 
+  shiny
+RoxygenNote: 7.1.0
