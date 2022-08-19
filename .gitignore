@@ -381,4 +381,4 @@ tags
 
 
 # installed shiny app
-./app.R
+app.R
