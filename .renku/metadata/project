@@ -1,0 +1,38 @@
+{
+  "@renku_data_type": "renku.domain_model.project.Project",
+  "@renku_oid": "project",
+  "agent_version": "2.7.0",
+  "annotations": [],
+  "creator": {
+    "@renku_data_type": "renku.domain_model.provenance.agent.Person",
+    "@renku_data_value": {
+      "affiliation": null,
+      "alternate_name": null,
+      "email": "rok.roskar@sdsc.ethz.ch",
+      "id": "mailto:rok.roskar@sdsc.ethz.ch",
+      "name": "Rok Roškar"
+    }
+  },
+  "date_created": {
+    "@renku_data_type": "datetime.datetime",
+    "@renku_data_value": "2020-10-13T07:34:08.190000+00:00"
+  },
+  "description": null,
+  "id": "/projects/rok.roskar/shiny-example-full",
+  "keywords": [],
+  "minimum_renku_version": "2.4.0",
+  "name": "shiny example",
+  "template_metadata": {
+    "@renku_data_type": "renku.domain_model.project.ProjectTemplateMetadata",
+    "@renku_data_value": {
+      "immutable_template_files": [],
+      "metadata": null,
+      "ssh_supported": false,
+      "template_id": null,
+      "template_ref": null,
+      "template_source": null,
+      "template_version": null
+    }
+  },
+  "version": "10"
+}
